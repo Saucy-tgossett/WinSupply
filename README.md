@@ -2,7 +2,7 @@
 
 ### Team Members 
   - **Tylar Gossett**
-  - **Prince Nareshkumar**
+  - **Prince Patel**
   - **Sami Mohammad**
 
 ## Table of Contents
