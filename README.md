@@ -2,8 +2,14 @@
 
 ### Team Members 
   - **Tylar Gossett**
-  - **Prince Nareshkumar**
+  - **Prince Patel**
   - **Sami Mohammad**
+
+<img width="1728" height="1084" alt="Dashboard" src="https://github.com/user-attachments/assets/7088dc48-dde5-4d18-a8c8-d14a6f779575" />
+
+<img width="1728" height="1084" alt="ViewALL" src="https://github.com/user-attachments/assets/0d76f9a9-bd2a-4e0f-839a-80f78be6d26b" />
+
+<img width="1728" height="1084" alt="CreateReview" src="https://github.com/user-attachments/assets/3d4bbc6b-69bc-4c57-9937-4a595d63d619" />
 
 ## Table of Contents
 - [Business Requirements](#Business-Requirements)
