@@ -44,3 +44,47 @@ The Models folder contains the three database models used to design our database
 
 > [!IMPORTANT]
 > The [model.md](Models/model.md) file includes descriptions and images of each model.
+>
+## How to Run the Database
+
+### Requirements
+- Docker Desktop or Docker Engine
+- Docker Compose
+
+### Start MariaDB
+
+1. Open a terminal in the Database folder.
+2. Navigate to the Initialization folder:
+
+   cd Initialization
+
+3. Start the MariaDB container:
+
+   docker compose up -d
+
+4. Check whether the container is running:
+
+   docker ps
+
+### Database Connection
+
+Use the following information to connect using a database client such as DBeaver:
+
+| Setting | Value |
+|---|---|
+| Database Type | MariaDB |
+| Host | localhost |
+| Port | 3306 |
+| Database | Bookish |
+| Username | user |
+| Password | password |
+
+### Stop the Database
+
+Run:
+
+   docker compose down
+
+The initialization SQL script automatically creates the
+database tables and inserts sample data when MariaDB
+initializes a fresh database.
