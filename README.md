@@ -12,9 +12,14 @@
 <img width="1728" height="1084" alt="CreateReview" src="https://github.com/user-attachments/assets/3d4bbc6b-69bc-4c57-9937-4a595d63d619" />
 
 ## Table of Contents
+- [Project Information](#Project-Information)
+    - [Project Overview](#Project-Overview)
+    - [Project Description](#Project-Description)
+    - [Important Project Repository's](#Important-Project-Repository's)
+    - [Bookish Presentation](#Bookish-Presentation)
 - [Business Requirements](#Business-Requirements)
     - [Vision](#Vision)
-    - [Mission](#Mission)
+    - [Mission/Goals](#Mission/Goals)
     - [Core User](#Core-User)
     - [What](#What)
     - [When](#When)
@@ -25,15 +30,38 @@
     - [Wireframe](#Wireframe)
     - [Brand Guide](#Brand-Guide)
 
+## Project Information
+
+### Project Overview
+
+Bookish is an application where users can create book reviews, comment, and connect with other book lovers.
+
+### Project Description
+
+Bookish provides a simple and user friendly platform for users to share their opinions on books. Users can create, view, search, and comment on reviews.
+
+### Important Project Repository's
+
+- [API Repository](https://github.com/Prince-code-hub/WinSupply-Eclipse)
+    - Contains the backend and API endpoints.
+- [UI Repository](https://github.com/sami-sami2004/UI-Eclipse-Winsupply)
+    - Contains the Angular frontend and user interface for Bookish.
+
+### Bookish Presentation
+
+- [Bookish Final Presentation](./Final-Presentation/BookishPresentation.pdf) - A presentation explaining the project, its design, and its final implementation.
+
 ## Business Requirements
 
 ### Vision
 
-An App Where you can post book recommendation.
+An app where users can post book recommendations.
 
-### Mission
+### Mission/Goals
 
-Make a user friendly and simple app to share book recommendation.
+- Make a user friendly and simple app to share book recommendation.
+- Allow users to discover new books through reviews, ratings, and recommendations.
+- Provide a platform where book enthusiasts can interact by leaving comments on book reviews.
 
 #### Core User
 
@@ -77,9 +105,17 @@ Enthusiastic Bookworms
 
 <img width="901" height="823" alt="Screenshot 2026-09-18 at 9 19 51 PM" src="/images/userflow.png" />
 
+#### Description
+
+The user flow shows how users will navigate through Bookish. Users will start on the dashboard, then they can choose to view all existing reviews or create a new review. Users can also view individual review details and interact with existing reviews by leaving comments.
+
 ### Wireframe
 
 <img width="1634" height="1334" alt="Screenshot 2026-09-18 215626" src="/images/wireframe.png" />
+
+#### Description
+
+The wireframes show the original planned layout and design of Bookish. They show the intended layout of the dashboard, view all, review creation, and review details pages.
 
 ----
 
@@ -88,4 +124,14 @@ Enthusiastic Bookworms
 ### Brand Guide
 
 <img width="1072" height="552" alt="Screenshot 2026-09-18 at 9 37 30 PM" src="/images/brandguide.png" />
+
+#### Color Scheme
+
+The Bookish color scheme is a mix of greens, deep reds, and browns.
+
+#### Tone and Personality
+
+- Simple and easy to navigate while being cozy.
+- Woodsy old Victorian library vibe.
+
 
